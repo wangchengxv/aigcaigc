@@ -18,3 +18,4 @@ cd frontend && npm install && npm run dev
 
 # ways_aigc_v
 # ways_aigc_v
+# aigcaigc
