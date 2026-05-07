@@ -15,3 +15,5 @@ docker-compose up -d
 cd backend && mvn spring-boot:run
 cd frontend && npm install && npm run dev
 ```
+
+# ways_aigc_v
